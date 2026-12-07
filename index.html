@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ɔdɔ Bakes | Birthday cakes in Kumasi</title>
+<meta name="description" content="Birthday cakes in Kumasi. Order from Ɔdɔ Bakes on WhatsApp: 024 412 3456.">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 1.05rem/1.6 system-ui, sans-serif; background: #fff7f1; color: #3b1f24; }
+  main, header, footer { max-width: 34rem; margin: auto; padding: 1.5rem; }
+  header { text-align: center; padding-top: 3rem; }
+  h1 { font: 700 3rem/1.1 Georgia, serif; margin: .5rem 0; color: #9d2449; }
+  h2 { font-family: Georgia, serif; margin-top: 0; }
+  section { background: #fff; border-radius: 1rem; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 2px 12px #9d24491a; }
+  label { display: block; font-weight: 600; margin-bottom: 1rem; }
+  input { display: block; width: 100%; font: inherit; padding: .7rem; margin-top: .3rem; border: 1px solid #b58a93; border-radius: .5rem; }
+  .btn { display: inline-block; width: 100%; text-align: center; font: 600 1.05rem system-ui, sans-serif; padding: .8rem; border: 0; border-radius: 2rem; background: #146c43; color: #fff; text-decoration: none; cursor: pointer; }
+  footer { text-align: center; }
+  a { color: #9d2449; }
+</style>
+</head>
+<body>
+<header>
+  <div style="font-size:3.5rem" aria-hidden="true">🎂</div>
+  <h1>Ɔdɔ Bakes</h1>
+  <p>Birthday cakes in Kumasi</p>
+  <a class="btn" href="https://wa.me/233244123456?text=Hello%20%C6%86d%C9%94%20Bakes%2C%20I%27d%20like%20to%20order%20a%20birthday%20cake.">Order on WhatsApp</a>
+</header>
+<main>
+  <section>
+    <h2>Leave your details</h2>
+    <p>Fill this in, then press <strong>send</strong> in WhatsApp so we get your message.</p>
+    <form id="contact" action="https://wa.me/233244123456">
+      <label>Your name <input id="name" autocomplete="name" required pattern=".*\S.*"></label>
+      <label>Your phone number <input id="phone" type="tel" autocomplete="tel" required pattern="\+?[0-9 ]{9,17}" title="Digits and spaces, for example 020 000 0000"></label>
+      <button class="btn">Continue to WhatsApp</button>
+    </form>
+    <noscript><p>The form needs JavaScript. Please message us on 024 412 3456.</p></noscript>
+  </section>
+</main>
+<footer>WhatsApp: <a href="https://wa.me/233244123456">024 412 3456</a></footer>
+<script>
+  document.getElementById('contact').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var text = 'Hello Ɔdɔ Bakes, my name is ' + document.getElementById('name').value.trim() +
+      '. My phone number is ' + document.getElementById('phone').value.trim() +
+      '. I would like to ask about a birthday cake.';
+    location.href = 'https://wa.me/233244123456?text=' + encodeURIComponent(text);
+  });
+</script>
+</body>
+</html>
